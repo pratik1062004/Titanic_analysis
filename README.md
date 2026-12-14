@@ -18,7 +18,7 @@ This project performs Exploratory Data Analysis (EDA) on the Titanic dataset usi
 - Jupyter Notebook
 
 ## Files Included
-- `titanic.csv` – Dataset
+- `titanic-dataset.csv` – Dataset
 - `titanic.py` – Python source code
 - `titanic_analysis.ipynb` – Jupyter Notebook
 
